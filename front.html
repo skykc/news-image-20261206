@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The World in One Picture — Sunday 6 December 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1024px; height:1024px; background:#f6f1e5; color:#16130e;
+    font-family: Arial, Helvetica, sans-serif; overflow:hidden; }
+  .page { width:1024px; height:1024px; padding:10px 14px 4px; }
+  /* ---------- masthead ---------- */
+  .mast { display:flex; justify-content:space-between; align-items:baseline;
+    border-bottom:3px solid #16130e; padding-bottom:2px; }
+  .mast .name { font-family: Georgia, 'Times New Roman', serif; font-weight:700;
+    font-size:21px; letter-spacing:2.5px; }
+  .mast .no { font-size:10px; letter-spacing:1.5px; color:#5a5344; }
+  h1.date { font-family: Georgia, serif; font-weight:700; font-size:46px;
+    line-height:1.0; letter-spacing:.5px; text-align:center; padding:2px 0 1px; }
+  h1.date .yr { color:#b3261e; }
+  .sub { text-align:center; font-size:10px; letter-spacing:2.2px; color:#5a5344;
+    padding-bottom:4px; border-bottom:1px solid #b9b09a; }
+  /* ---------- KPI strip ---------- */
+  .kpi { display:flex; gap:6px; margin:4px 0; }
+  .kpi div { flex:1; background:#16130e; color:#f6f1e5; text-align:center;
+    padding:4px 2px 3px; border-radius:3px; }
+  .kpi b { display:block; font-size:18px; line-height:1; }
+  .kpi span { font-size:8.5px; letter-spacing:1px; color:#d8cfae; }
+  .kpi div.red { background:#b3261e; } .kpi div.red span { color:#f3d9d5; }
+  /* ---------- map ---------- */
+  .mapwrap { border:1.5px solid #16130e; background:#dcebf5; position:relative; }
+  .mapwrap .maptitle { position:absolute; top:3px; left:6px; font-size:10px;
+    font-weight:700; letter-spacing:1.8px; background:#16130e; color:#fff;
+    padding:2px 6px; z-index:2; }
+  .mapwrap .mapnote { position:absolute; bottom:3px; right:6px; font-size:8.5px;
+    color:#33475e; z-index:2; background:rgba(255,255,255,.75); padding:1px 4px; }
+  /* ---------- scenes grid ---------- */
+  .grid { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:4px; margin-top:4px; }
+  .scene { border:1.5px solid #16130e; background:#fffdf6; padding:3px 6px 3px;
+    position:relative; overflow:hidden; }
+  .scene .top { display:flex; justify-content:space-between; align-items:center; }
+  .num { width:20px; height:20px; border-radius:50%; background:#b3261e; color:#fff;
+    font-weight:700; font-size:12px; text-align:center; line-height:20px; flex:none; }
+  .tag { font-size:8px; font-weight:700; letter-spacing:1.2px; padding:2px 5px;
+    border-radius:2px; color:#fff; }
+  .t-am { background:#b3261e; } .t-eu { background:#1e3a5f; } .t-as { background:#0f766e; }
+  .t-me { background:#b45309; } .t-sp { background:#166534; } .t-mk { background:#6d28d9; }
+  .conf { font-size:9px; letter-spacing:1px; color:#b3261e; font-weight:700; }
+  .scene h2 { font-family: Georgia, serif; font-size:12.5px; line-height:1.1;
+    margin:1px 0 2px; }
+  .scene .art { height:26px; margin:1px 0 3px; border:1px solid #d8d0ba;
+    background:#eef2e6; }
+  .scene .art svg { display:block; width:100%; height:100%; }
+  .badge { display:inline-block; background:#fef3c7; border:1px solid #b45309;
+    color:#7c2d12; font-size:9.5px; font-weight:700; padding:1px 5px;
+    border-radius:2px; margin-bottom:1px; }
+  .why { font-size:9.5px; line-height:1.2; color:#33302a; }
+  .why b { color:#b3261e; }
+  .src { font-size:8px; letter-spacing:.8px; color:#6b6455; margin-top:1px; }
+  .wide { grid-column:1 / -1; display:flex; gap:8px; align-items:stretch; }
+  .wide .art { width:300px; height:62px; flex:none; margin:0; }
+  .wide .txt { flex:1; }
+  .wide h2 { font-size:16px; }
+  .wide .why { font-size:11px; }
+  /* ---------- list ---------- */
+  .listhead { margin-top:5px; border-top:2px solid #16130e; border-bottom:1px solid #16130e;
+    padding:2px 0; font-size:11px; font-weight:700; letter-spacing:1.6px; }
+  .list { display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 14px; margin-top:2px; }
+  .li { font-size:9.5px; line-height:1.25; padding:1px 0; color:#26221a; }
+  .li b { color:#b3261e; }
+  .li .s { color:#6b6455; font-size:8.5px; }
+  /* ---------- footer ---------- */
+  .foot { margin-top:2px; border-top:2px solid #16130e; padding-top:2px;
+    display:flex; justify-content:space-between; gap:10px; }
+  .foot .dc { font-size:9px; line-height:1.3; }
+  .foot .dc b { color:#166534; }
+  .foot .hs { font-size:9px; line-height:1.3; text-align:right; }
+  .foot .hs .d1 { color:#b3261e; } .foot .hs .d2 { color:#b45309; } .foot .hs .d3 { color:#6b6455; }
+</style></head>
+<body><div class="page">
+  <div class="mast">
+    <div class="name">THE WORLD IN ONE PICTURE</div>
+    <div class="no">ONE DAY · ONE IMAGE</div>
+  </div>
+  <h1 class="date">SUNDAY 6 DECEMBER <span class="yr">2026</span></h1>
+  <div class="sub">THE DAY'S WORLD NEWS — 36 STORIES FROM THE OVERNIGHT WIRES AND TODAY'S EVENTS</div>
+
+  <div class="kpi">
+    <div><b>36</b><span>STORIES</span></div>
+    <div><b>13</b><span>SCENES PINNED</span></div>
+    <div class="red"><b>−15.5%</b><span>BITCOIN IN A DAY</span></div>
+    <div><b>26</b><span>KILLED · TUNNEL FIRE</span></div>
+    <div><b>600,000+</b><span>RUSSIAN TROOPS KILLED</span></div>
+  </div>
+
+  <div class="mapwrap">
+    <div class="maptitle">WHERE IT HAPPENED — 13 SCENES, PINNED</div>
+    <svg width="996" height="112" viewBox="0 0 1000 150" preserveAspectRatio="none">
+      <rect width="1000" height="150" fill="#dcebf5"/>
+      <g fill="#cfe0c8" stroke="#8fae84" stroke-width="1">
+        <polygon points="40,30 90,18 150,15 210,18 260,22 310,28 340,38 320,55 290,60 260,52 240,70 200,78 160,72 120,80 90,70 60,55 35,45"/>
+        <polygon points="330,8 360,6 375,18 350,26 330,20"/>
+        <polygon points="300,72 340,68 380,72 400,85 390,105 370,125 350,135 330,120 315,100 295,85"/>
+        <polygon points="455,60 500,48 560,46 610,50 640,60 630,80 610,100 580,118 550,122 520,110 490,95 465,80"/>
+        <polygon points="475,38 500,30 530,22 570,18 605,24 610,32 580,38 550,42 520,44 490,42"/>
+        <polygon points="615,30 680,18 760,14 850,12 950,14 995,20 990,40 950,55 880,62 820,68 760,70 700,62 650,55 620,45"/>
+        <polygon points="820,108 860,100 920,102 945,112 930,124 870,126 830,120"/>
+        <circle cx="800" cy="86" r="3"/><circle cx="828" cy="90" r="3"/><circle cx="848" cy="84" r="2.5"/>
+        <circle cx="493" cy="27" r="3"/>
+      </g>
+      <g stroke="#b9cfe0" stroke-width="0.7">
+        <line x1="0" y1="75" x2="1000" y2="75"/><line x1="0" y1="38" x2="1000" y2="38"/><line x1="0" y1="112" x2="1000" y2="112"/>
+      </g>
+      <g font-family="Arial" font-size="8.5" fill="#5b7a99" letter-spacing="1">
+        <text x="18" y="145">NORTH AMERICA</text><text x="300" y="145">SOUTH AMERICA</text>
+        <text x="480" y="140">AFRICA</text><text x="700" y="140">ASIA</text><text x="880" y="140">AUSTRALIA</text>
+        <text x="470" y="14">EUROPE</text>
+      </g>
+      <g font-family="Arial" font-weight="bold" font-size="10" text-anchor="middle">
+        <g><circle cx="185" cy="58" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="185" y="61.5" fill="#fff">1</text></g>
+        <g><circle cx="828" cy="64" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="828" y="67.5" fill="#fff">2</text></g>
+        <g><circle cx="695" cy="60" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="695" y="63.5" fill="#fff">3</text></g>
+        <g><circle cx="628" cy="74" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="628" y="77.5" fill="#fff">4</text></g>
+        <g><circle cx="672" cy="66" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="672" y="69.5" fill="#fff">5</text></g>
+        <g><circle cx="565" cy="30" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="565" y="33.5" fill="#fff">6</text></g>
+        <g><circle cx="840" cy="33" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="840" y="36.5" fill="#fff">7</text></g>
+        <g><circle cx="285" cy="38" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="285" y="41.5" fill="#fff">8</text></g>
+        <g><circle cx="135" cy="48" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="135" y="51.5" fill="#fff">9</text></g>
+        <g><circle cx="498" cy="26" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="498" y="29.5" fill="#fff">10</text></g>
+        <g><circle cx="652" cy="54" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="652" y="57.5" fill="#fff">11</text></g>
+        <g><circle cx="160" cy="50" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="160" y="53.5" fill="#fff">12</text></g>
+        <g><circle cx="515" cy="40" r="8.5" fill="#b3261e" stroke="#fff" stroke-width="1.5"/><text x="515" y="43.5" fill="#fff">13</text></g>
+      </g>
+    </svg>
+    <div class="mapnote">PIN NUMBERS MATCH THE SCENES BELOW</div>
+  </div>
+
+  <div class="grid">
+    <!-- 1 FORT HOOD -->
+    <div class="scene">
+      <div class="top"><span class="num">1</span><span class="tag t-am">USA · TEXAS</span><span class="conf">●●●</span></div>
+      <h2>Fort Hood shooter executed by firing squad</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#e7e5e4"/>
+        <rect x="14" y="8" width="70" height="30" fill="#d6d3d1" stroke="#78716c"/>
+        <polygon points="14,8 49,0 84,8" fill="#a8a29e"/><rect x="44" y="20" width="10" height="18" fill="#57534e"/>
+        <rect x="100" y="8" width="118" height="30" fill="#1e3a5f"/>
+        <text x="106" y="22" font-family="Arial" font-size="9" font-weight="bold" fill="#fff">FIRST SINCE 1961</text>
+        <text x="106" y="34" font-family="Arial" font-size="8" fill="#bfdbfe">13 KILLED AT FORT HOOD, 2009</text>
+      </svg></div>
+      <span class="badge">NIDAL HASAN · EXECUTED SATURDAY</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The first US military execution in 65 years, after years of legal battles.</div>
+      <div class="src">BBC · AP</div>
+    </div>
+    <!-- 2 TUNNEL FIRE -->
+    <div class="scene">
+      <div class="top"><span class="num">2</span><span class="tag t-as">CHINA · FUJIAN</span><span class="conf">●●●</span></div>
+      <h2>Truck fire in expressway tunnel kills 26</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#1c1917"/>
+        <path d="M0 46 L0 20 Q115 2 230 20 L230 46 Z" fill="#44403c"/>
+        <path d="M60 46 L60 26 Q115 14 170 26 L170 46 Z" fill="#0c0a09"/>
+        <path d="M100 30 q6 -12 12 0 q6 -10 12 0 q6 -12 12 0" fill="none" stroke="#f97316" stroke-width="3"/>
+        <path d="M104 34 q8 -10 16 0" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+        <rect x="96" y="38" width="38" height="8" fill="#78716c"/>
+        <text x="150" y="16" font-family="Arial" font-size="8" font-weight="bold" fill="#fca5a5">JIKENG TUNNEL</text>
+      </svg></div>
+      <span class="badge">26 KILLED · TRAPPED BY THE BLAZE</span>
+      <div class="why"><b>WHY IT MATTERS:</b> One of China's deadliest road-tunnel fires; the truck caught fire late Friday.</div>
+      <div class="src">XINHUA · REUTERS</div>
+    </div>
+    <!-- 3 REKO DIQ -->
+    <div class="scene">
+      <div class="top"><span class="num">3</span><span class="tag t-as">PAKISTAN</span><span class="conf">●●●</span></div>
+      <h2>Militants storm gold mine, eight killed</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#fef3c7"/>
+        <polygon points="0,46 40,8 80,46" fill="#d6a419"/><polygon points="50,46 100,4 150,46" fill="#b45309"/><polygon points="110,46 160,14 210,46" fill="#92400e"/>
+        <rect x="170" y="18" width="8" height="28" fill="#57534e"/><rect x="162" y="10" width="24" height="8" fill="#1c1917"/>
+        <circle cx="174" cy="26" r="3" fill="#fbbf24"/>
+        <text x="8" y="42" font-family="Arial" font-size="8" fill="#78350f">REKO DIQ · COPPER-GOLD MINE</text>
+      </svg></div>
+      <span class="badge">8 KILLED · 3 FOREIGNERS · 7 GUNMEN DEAD</span>
+      <div class="why"><b>WHY IT MATTERS:</b> Hostages seized at Barrick's giant mine project in Balochistan; all attackers killed.</div>
+      <div class="src">SCMP · REUTERS</div>
+    </div>
+    <!-- 4 SAUDI-HOUTHI -->
+    <div class="scene">
+      <div class="top"><span class="num">4</span><span class="tag t-me">MIDDLE EAST</span><span class="conf">●●●</span></div>
+      <h2>Saudi coalition hits back as Houthis threaten Riyadh</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#fef9c3"/>
+        <rect x="14" y="16" width="16" height="30" fill="#b45309"/><rect x="36" y="8" width="16" height="38" fill="#92400e"/><rect x="58" y="20" width="14" height="26" fill="#b45309"/>
+        <path d="M120 40 L150 12 L180 40" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+        <path d="M150 12 l-4 10 h8 Z" fill="#b3261e"/>
+        <path d="M186 40 L206 20 L222 40" fill="none" stroke="#b45309" stroke-width="2"/>
+        <text x="96" y="44" font-family="Arial" font-size="8" fill="#78350f">“DECISIVE MILITARY RESPONSE”</text>
+      </svg></div>
+      <span class="badge">RIYADH SITES THREATENED IN TURN</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The Yemen war spills back onto Saudi soil as the Houthis vow strikes on the capital.</div>
+      <div class="src">REUTERS · JAPAN TODAY</div>
+    </div>
+    <!-- 5 F-16 -->
+    <div class="scene">
+      <div class="top"><span class="num">5</span><span class="tag t-me">GULF · HORMUZ</span><span class="conf">●●●</span></div>
+      <h2>F-16 down near Hormuz; pilot rescued</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#bae6fd"/><rect y="30" width="230" height="16" fill="#0369a1"/>
+        <path d="M20 22 L70 16 L120 20 L100 26 L40 28 Z" fill="#64748b"/>
+        <path d="M120 20 L140 14 L140 26 Z" fill="#475569"/>
+        <path d="M70 16 L78 8 L84 16 Z" fill="#475569"/>
+        <rect x="150" y="32" width="46" height="8" fill="#e2e8f0" stroke="#475569"/>
+        <circle cx="173" cy="30" r="4" fill="#f97316"/>
+        <text x="150" y="14" font-family="Arial" font-size="8" font-weight="bold" fill="#0c4a6e">PILOT SAFE</text>
+      </svg></div>
+      <span class="badge">FRIENDLY-FIRE PROBE · IRAN CLAIMS BOAT</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The US is investigating whether its own fire downed the jet; Iran says it seized the rescue boat.</div>
+      <div class="src">WSJ · US CENTCOM</div>
+    </div>
+    <!-- 6 UKRAINE TOLL -->
+    <div class="scene">
+      <div class="top"><span class="num">6</span><span class="tag t-eu">UKRAINE</span><span class="conf">●●●</span></div>
+      <h2>UK spy chief: 600,000+ Russian troops killed</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#dbeafe"/>
+        <rect x="14" y="10" width="60" height="26" fill="#1e3a5f"/>
+        <text x="20" y="27" font-family="Arial" font-size="11" font-weight="bold" fill="#fff">MI6</text>
+        <text x="84" y="20" font-family="Georgia" font-size="16" font-weight="bold" fill="#1e3a5f">600,000+</text>
+        <text x="84" y="33" font-family="Arial" font-size="8" fill="#334155">KILLED SINCE FEB 2022</text>
+        <text x="84" y="43" font-family="Arial" font-size="8" fill="#334155">NEARLY 5 YEARS OF WAR</text>
+      </svg></div>
+      <span class="badge">BRITAIN'S FOREIGN SPY CHIEF</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The starkest official toll yet as Russia strikes Kyiv for a fifth straight day.</div>
+      <div class="src">REUTERS · JAPAN TODAY</div>
+    </div>
+    <!-- 7 SPACE TEST -->
+    <div class="scene">
+      <div class="top"><span class="num">7</span><span class="tag t-as">CHINA · SPACE</span><span class="conf">●●●</span></div>
+      <h2>China tested a satellite missile-kill</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#0f172a"/>
+        <circle cx="200" cy="10" r="1.5" fill="#fff"/><circle cx="180" cy="20" r="1.2" fill="#fff"/><circle cx="215" cy="28" r="1.2" fill="#fff"/>
+        <ellipse cx="115" cy="23" rx="80" ry="12" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 3"/>
+        <rect x="104" y="17" width="22" height="12" fill="#94a3b8" stroke="#e2e8f0"/>
+        <rect x="88" y="20" width="16" height="6" fill="#2563eb"/><rect x="126" y="20" width="16" height="6" fill="#2563eb"/>
+        <path d="M115 29 L100 44" stroke="#f97316" stroke-width="2"/>
+        <text x="8" y="42" font-family="Arial" font-size="8" fill="#e2e8f0">SHIYAN-33 · OCTOBER TEST</text>
+      </svg></div>
+      <span class="badge">FIRST KNOWN SATELLITE INTERCEPT</span>
+      <div class="why"><b>WHY IT MATTERS:</b> A satellite fired at a ground-launched missile — a first that could change space warfare.</div>
+      <div class="src">REUTERS</div>
+    </div>
+    <!-- 8 BITCOIN -->
+    <div class="scene">
+      <div class="top"><span class="num">8</span><span class="tag t-mk">MARKETS</span><span class="conf">●●●</span></div>
+      <h2>Bitcoin crashes below $42,000</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#0f172a"/>
+        <polyline points="8,8 40,12 70,10 100,20 130,18 160,30 190,30 222,42" fill="none" stroke="#f97316" stroke-width="2.5"/>
+        <circle cx="40" cy="23" r="13" fill="#f59e0b"/><text x="40" y="27" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">₿</text>
+        <text x="104" y="16" font-family="Arial" font-size="10" font-weight="bold" fill="#f87171">2-YEAR LOW</text>
+        <text x="104" y="30" font-family="Arial" font-size="7" fill="#cbd5e1">S&amp;P −1.5% · NASDAQ −2.4% FRI</text>
+      </svg></div>
+      <span class="badge">BTC −15.5% IN A DAY · −25.8% IN TWO</span>
+      <div class="why"><b>WHY IT MATTERS:</b> AI warnings that today's encryption could be broken send crypto — and Wall Street — plunging.</div>
+      <div class="src">AP · COINGLASS</div>
+    </div>
+    <!-- 9 NVIDIA -->
+    <div class="scene">
+      <div class="top"><span class="num">9</span><span class="tag t-am">TECH · USA</span><span class="conf">●●●</span></div>
+      <h2>Nvidia delays filing as Huang is probed</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#14532d"/>
+        <rect x="12" y="8" width="52" height="30" fill="#166534" stroke="#bbf7d0"/>
+        <g fill="#bbf7d0"><rect x="18" y="14" width="8" height="8"/><rect x="30" y="14" width="8" height="8"/><rect x="42" y="14" width="8" height="8"/><rect x="18" y="26" width="8" height="8"/><rect x="30" y="26" width="8" height="8"/><rect x="42" y="26" width="8" height="8"/></g>
+        <polyline points="78,12 100,18 122,14 144,26 166,22 188,34 212,30" fill="none" stroke="#f87171" stroke-width="2.5"/>
+        <text x="76" y="42" font-family="Arial" font-size="7.5" fill="#dcfce7">SHARES −7.8% · $138.81</text>
+      </svg></div>
+      <span class="badge">10-Q DELAYED · CONTROL LAPSES</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The AI giant's accounting probe deepens a bruising week in Washington over chip smuggling.</div>
+      <div class="src">REUTERS · SEC FILING</div>
+    </div>
+    <!-- 10 PREMIER LEAGUE -->
+    <div class="scene">
+      <div class="top"><span class="num">10</span><span class="tag t-sp">SPORT · FOOTBALL</span><span class="conf">●●●</span></div>
+      <h2>Premier League: Chelsea crush Liverpool 3–0</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#166534"/>
+        <g stroke="#fff" stroke-width="1" opacity="0.7"><line x1="115" y1="4" x2="115" y2="42"/><circle cx="115" cy="23" r="8" fill="none"/></g>
+        <circle cx="60" cy="23" r="12" fill="#fff"/><polygon points="60,13 68,19 65,29 55,29 52,19" fill="#166534"/>
+        <text x="85" y="18" font-family="Arial" font-size="11" font-weight="bold" fill="#fff">CHE 3–0 LIV</text>
+        <text x="85" y="31" font-family="Arial" font-size="8" fill="#bbf7d0">MUN 3–1 COV · MCI 1–1 BRE</text>
+        <text x="178" y="18" font-family="Arial" font-size="9" font-weight="bold" fill="#fde68a">7 GAMES</text>
+        <text x="178" y="31" font-family="Arial" font-size="8" fill="#bbf7d0">SATURDAY</text>
+      </svg></div>
+      <span class="badge">UNITED END WINLESS RUN · CITY HELD</span>
+      <div class="why"><b>WHY IT MATTERS:</b> United win 3–1 after a fan protest delays kick-off 95 minutes; Villa rally from 3–0 down.</div>
+      <div class="src">THE TIMES</div>
+    </div>
+    <!-- 11 F1 -->
+    <div class="scene">
+      <div class="top"><span class="num">11</span><span class="tag t-sp">SPORT · F1</span><span class="conf">●○○</span></div>
+      <h2>F1 finale today: Hadjar on maiden pole</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#0c4a6e"/>
+        <path d="M8 38 Q60 30 110 36 T222 34" fill="none" stroke="#f8fafc" stroke-width="3" stroke-dasharray="10 6"/>
+        <path d="M30 30 L60 26 L95 24 L130 28 L120 34 L45 36 Z" fill="#dc2626"/>
+        <circle cx="55" cy="36" r="5" fill="#111"/><circle cx="105" cy="34" r="5" fill="#111"/>
+        <circle cx="55" cy="36" r="2" fill="#94a3b8"/><circle cx="105" cy="34" r="2" fill="#94a3b8"/>
+        <text x="132" y="16" font-family="Arial" font-size="8.5" font-weight="bold" fill="#fde68a">HADJAR 1:23.956</text>
+        <text x="132" y="28" font-family="Arial" font-size="8" fill="#e0f2fe">RACE 17:00 · 58 LAPS</text>
+      </svg></div>
+      <span class="badge">ANTONELLI ALREADY CHAMPION · 427 PTS</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The season ends at Yas Marina with the title won — but the final win and third place still open.</div>
+      <div class="src">FORMULA1.COM</div>
+    </div>
+    <!-- 12 TSMC -->
+    <div class="scene">
+      <div class="top"><span class="num">12</span><span class="tag t-am">USA · TECH</span><span class="conf">●●●</span></div>
+      <h2>TSMC breaks ground on 5th Arizona fab</h2>
+      <div class="art"><svg viewBox="0 0 230 46" preserveAspectRatio="none">
+        <rect width="230" height="46" fill="#dbeafe"/>
+        <rect x="16" y="14" width="70" height="24" fill="#fff" stroke="#1e3a5f"/>
+        <g fill="#93c5fd"><rect x="22" y="20" width="10" height="6"/><rect x="38" y="20" width="10" height="6"/><rect x="54" y="20" width="10" height="6"/><rect x="22" y="29" width="10" height="6"/><rect x="38" y="29" width="10" height="6"/><rect x="54" y="29" width="10" height="6"/></g>
+        <rect x="100" y="10" width="118" height="12" fill="#1e3a5f"/>
+        <text x="106" y="19" font-family="Arial" font-size="8" font-weight="bold" fill="#fff">$265BN TOTAL INVESTMENT</text>
+        <text x="100" y="36" font-family="Arial" font-size="8" fill="#1e3a5f">TRUMP ATTENDS GROUND-BREAKING</text>
+      </svg></div>
+      <span class="badge">APPLE · AMD · BROADCOM THERE</span>
+      <div class="why"><b>WHY IT MATTERS:</b> The biggest US chip bet yet — Trump calls it the largest industrial investment in US history.</div>
+      <div class="src">LTN · AP</div>
+    </div>
+    <!-- 13 CHESS — wide banner -->
+    <div class="scene wide">
+      <div class="art"><svg viewBox="0 0 300 96" preserveAspectRatio="none">
+        <rect width="300" height="96" fill="#fef9c3"/>
+        <g><rect x="10" y="8" width="80" height="80" fill="#fff" stroke="#78350f" stroke-width="2"/><rect x="10" y="8" width="20" height="20" fill="#78350f"/><rect x="50" y="8" width="20" height="20" fill="#78350f"/><rect x="30" y="28" width="20" height="20" fill="#78350f"/><rect x="70" y="28" width="20" height="20" fill="#78350f"/><rect x="10" y="48" width="20" height="20" fill="#78350f"/><rect x="50" y="48" width="20" height="20" fill="#78350f"/><rect x="30" y="68" width="20" height="20" fill="#78350f"/><rect x="70" y="68" width="20" height="20" fill="#78350f"/></g>
+        <circle cx="40" cy="38" r="9" fill="#1c1917"/><circle cx="60" cy="58" r="9" fill="#fff" stroke="#1c1917" stroke-width="2"/>
+        <text x="110" y="34" font-family="Georgia" font-size="26" font-weight="bold" fill="#1c1917">5½ – 3½</text>
+        <text x="110" y="56" font-family="Arial" font-size="11" font-weight="bold" fill="#b3261e">SINDAROV LEADS</text>
+        <text x="110" y="74" font-family="Arial" font-size="10" fill="#57534e">GAME 10 TODAY · 15:00 CET</text>
+      </svg></div>
+      <div class="txt">
+        <div class="top"><span class="num">13</span><span class="tag t-sp">CHESS · GENEVA</span><span class="conf">●○○</span></div>
+        <h2>World chess: Game 10 today — Gukesh must win</h2>
+        <span class="badge">SINDAROV LEADS 5½–3½ · FIRST TO 7½</span>
+        <div class="why"><b>WHY IT MATTERS:</b> The defending champion has White and five games left; another loss all but ends his reign.</div>
+        <div class="src">CHESS.COM · FIDE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="listhead">THE REST OF THE DAY — STORIES 14 TO 36</div>
+  <div class="list">
+    <div class="li"><b>14</b> US jobs stall: employers cut <b>6,000</b> jobs in Nov.; unemployment falls to 4%. <span class="s">AP</span></div>
+    <div class="li"><b>15</b> Democrats seek leverage over the Iran war in shutdown talks. <span class="s">REUTERS</span></div>
+    <div class="li"><b>16</b> Trump: Putin will skip the Florida G20; Lavrov to lead Russia. <span class="s">AP</span></div>
+    <div class="li"><b>17</b> UN chief: Hormuz can reopen if the US accepts Iran's enrichment right. <span class="s">MING PAO</span></div>
+    <div class="li"><b>18</b> Fire at Russia's Sarov nuclear research centre kills five. <span class="s">AP</span></div>
+    <div class="li"><b>19</b> Trump warns firms not building in the US could face 300% tariffs. <span class="s">UDN</span></div>
+    <div class="li"><b>20</b> OpenAI + Anthropic: AI testing found flaws in internet cryptography. <span class="s">THE VERGE</span></div>
+    <div class="li"><b>21</b> Trump names Mike Waltz press secretary from 1 Jan. <span class="s">TRUTH SOCIAL</span></div>
+    <div class="li"><b>22</b> John Bolton jailed 6 months over classified material. <span class="s">BBC</span></div>
+    <div class="li"><b>23</b> House passes bill letting states sue over Epstein records. <span class="s">AP</span></div>
+    <div class="li"><b>24</b> Senate Democrats re-elect Schumer <b>38–12</b>. <span class="s">AP</span></div>
+    <div class="li"><b>25</b> House Democrats secure <b>258 seats</b> — largest majority since 1992. <span class="s">WH NEWS</span></div>
+    <div class="li"><b>26</b> Mangione asks for a 25-year maximum; 'not a hero' letter to judge. <span class="s">BBC</span></div>
+    <div class="li"><b>27</b> Man shot by ICE in San Antonio in critical but stable condition. <span class="s">PBS</span></div>
+    <div class="li"><b>28</b> China water-cannons a Philippine coast guard vessel twice. <span class="s">INSHORTS</span></div>
+    <div class="li"><b>29</b> Nepal confirms thousands more deaths from August floods. <span class="s">WH NEWS</span></div>
+    <div class="li"><b>30</b> Vatican report: nuns and friars abused by superiors. <span class="s">WH NEWS</span></div>
+    <div class="li"><b>31</b> Exiled opposition leader González returns to Venezuela. <span class="s">WH NEWS</span></div>
+    <div class="li"><b>32</b> M6.1 quake hits the southern East Pacific Rise. <span class="s">USGS</span></div>
+    <div class="li"><b>33</b> November 2026: first month ever &gt;2°C above pre-industrial levels. <span class="s">COPERNICUS</span></div>
+    <div class="li"><b>34</b> NFL: Broncos edge Seahawks <b>17–14</b> in OT; Texans 34–31 Jaguars. <span class="s">PFR</span></div>
+    <div class="li"><b>35</b> Celtic rout St Johnstone <b>5–1</b> in Scotland. <span class="s">SPORTING AVENUE</span></div>
+    <div class="li"><b>36</b> Taiwan premier refuses countersignature for the 11th time. <span class="s">LTN</span></div>
+  </div>
+
+  <div class="foot">
+    <div class="dc"><b>DATE CHECK ✓ — SUNDAY 6 DECEMBER 2026.</b> All 36 stories from the overnight wires of 5–6 Dec 2026 + today's events. No story dated before 5 Dec 2026.</div>
+    <div class="hs"><span class="d1">●●● CONFIRMED</span> — wire-reported<br><span class="d2">●●○ REPORTED</span> — single outlet · <span class="d3">●○○ TODAY</span> — result to come</div>
+  </div>
+</div>
+<script>window.__shotReady = true;</script>
+</body></html>
